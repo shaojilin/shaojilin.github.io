@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shaojilin.github.io/sitemap.xml
