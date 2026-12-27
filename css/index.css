@@ -6543,3 +6543,15 @@ blockquote.pullquote.right {
   color: #f47466;
   font-weight: bold;
 }
+
+/* mobile scroll smoothness (2026-12-28) */
+@media screen and (max-width: 768px) {
+  #page-header.full_page { background-attachment: scroll; }
+  #recent-posts .recent-post-item,
+  .article-sort-item { content-visibility: auto; contain-intrinsic-size: auto 320px; }
+}
+@media (hover: none) {
+  #recent-posts .recent-post-item .post_cover img,
+  #recent-posts .recent-post-item:hover .post_cover img { transition: none; transform: none; }
+  .card-widget, #recent-posts .recent-post-item { transition: none; }
+}
