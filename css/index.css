@@ -6555,3 +6555,10 @@ blockquote.pullquote.right {
   #recent-posts .recent-post-item:hover .post_cover img { transition: none; transform: none; }
   .card-widget, #recent-posts .recent-post-item { transition: none; }
 }
+
+/* cover placeholder + fade-in (2026-12-28) */
+#recent-posts .recent-post-item .post_cover,
+.article-sort-item-img { background: linear-gradient(135deg,#2b3a55,#4a6fa5); }
+img.post-bg, .article-sort-item-img img { animation: coverFade .6s ease both; }
+@keyframes coverFade { from { opacity: 0; } to { opacity: 1; } }
+#page-header { background-color: #2b3a55; }
